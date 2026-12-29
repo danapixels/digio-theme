@@ -1,7 +1,7 @@
 {
   "name": "digio-theme",
-  "version": "1.0.0",
-  "description": "",
+  "version": "1.0.1",
+  "description": "A pixel, ASCII, and retro Hugo theme.",
   "main": "index.js",
   "scripts": {
     "build": "tailwindcss -i assets/css/styles.css -o static/css/styles.css",
