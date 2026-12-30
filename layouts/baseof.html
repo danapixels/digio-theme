@@ -7,7 +7,7 @@
         {{ partial "head.html" . }}
     </head>
     <body>
-        <header>{{ partial "header.html" . }}</header>
+        {{ partial "header.html" . }}
         <div class="flex justify-center">
             <img src="/border-home1.png" alt="border-home1" />
         </div>
@@ -18,9 +18,9 @@
         </main>
         {{ if or .IsHome (or (in (slice "post" "posts" "blog") .Type) (in (slice
         "posts" "blog") .Section)) }}
-        <div class="mx-auto w-full max-w-4xl px-4 py-2 mt-8">
+        <h2 class="mx-auto w-full max-w-4xl px-4 py-2 mt-8">
             <img src="/recent-work.png" alt="recent-work" />
-        </div>
+        </h2>
         <div class="mx-auto w-full max-w-4xl px-4 py-4">
             {{/* Get regular posts */}} {{ $candidates := where
             site.RegularPages "Type" "in" (slice "posts" "post" "blog") }} {{ if
@@ -92,6 +92,6 @@
         <div class="flex justify-center">
             <img src="/border-home1.png" alt="border-home1" />
         </div>
-        <footer>{{ partial "footer.html" . }}</footer>
+        {{ partial "footer.html" . }}
     </body>
 </html>

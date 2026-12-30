@@ -10,11 +10,15 @@
 	</div>
 	<div class="grid lg:grid-rows-2 gap-4">
 		<div class="not-prose flex cursor-default flex-col space-y-2 rounded-lg border border-white p-6">
-			<img src="{{ or $p.statusImage "/status.png" }}" alt="Status" class="self-start">
+			<h3 class="heading-image">
+				<img src="{{ or $p.statusImage "/status.png" }}" alt="Status" class="self-start">
+			</h3>
 			{{ with $p.statusText }}<div>{{ . | markdownify }}</div>{{ end }}
 		</div>
 		<div class="not-prose flex cursor-default flex-col space-y-2 rounded-lg border border-white p-6">
-			<img src="{{ or $p.watchingImage "/watching.png" }}" alt="Watching" class="self-start">
+			<h3 class="heading-image">
+				<img src="{{ or $p.watchingImage "/watching.png" }}" alt="Watching" class="self-start">
+			</h3>
 			{{ if or $p.watchingUrl $p.watchingText }}
 				<p class="underline">
 					{{ if $p.watchingUrl }}<a href="{{ $p.watchingUrl }}">{{ end }}

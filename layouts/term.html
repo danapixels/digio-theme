@@ -1,6 +1,6 @@
 {{ define "main" }}
   <div class="mx-auto w-full max-w-4xl px-4 py-6">
-    <h1 class="py-2">⋅˚₊‧ ୨ {{ lower .Title }} tag ୧ ‧₊˚ ⋅</h1>
+    <h2 class="py-2">⋅˚₊‧ ୨ {{ lower .Title }} tag ୧ ‧₊˚ ⋅</h2>
 
     {{ $posts := sort .Pages "Date" "desc" }}
 
@@ -39,14 +39,15 @@
           {{ if not $teaser }}{{ $teaser = .Summary }}{{ end }}
 
           <a href="{{ .RelPermalink }}" class="block">
-            <article class="not-prose flex cursor-pointer flex-col space-y-4 rounded-lg border border-transparent p-6 transition-all duration-150 hover:border-white">
-              <h2 class="text-xl font-semibold">
+            <article
+              class="not-prose flex cursor-pointer flex-col space-y-4 rounded-lg border border-transparent p-6 transition-all duration-150 hover:border-white">
+              <h3 class="text-xl font-semibold !m-0">
                 <span class="text-white flex items-center">
                   {{ with $icon }}<img src="{{ . }}" alt="" class="mr-2">{{ end }}
                   {{ .LinkTitle }}
                 </span>
-              </h2>
-              <ul class="pl-5">
+              </h3>
+              <ul class="pl-5 mt-4">
                 <li><time class="text-sm text-gray-300">{{ .Date.Format "January 2, 2006" }}</time></li>
                 {{ with $teaser }}<li><em>{{ . | plainify | truncate 140 }}</em></li>{{ end }}
               </ul>

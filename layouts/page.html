@@ -1,7 +1,7 @@
 {{ define "main" }}
   <div class="flex">
     <div class="flex-1">
-      <h1 class=" py-2">{{ .Title }}</h1>
+      <h2 class="!mt-0 py-2">{{ .Title }}</h2>
       {{ $dateMachine := .Date | time.Format "2006-01-02T15:04:05-07:00" }}
       {{ $dateHuman := .Date | time.Format ":date_long" }}
       <time datetime="{{ $dateMachine }}" class="block mb-4">{{ $dateHuman }}</time>
@@ -12,10 +12,10 @@
     </div>
     {{ $toc := .TableOfContents }}
     {{ if and $toc (ne $toc "<nav id=\"TableOfContents\"></nav>") }}
-    <div class="w-64 ml-10 toc-container">
-      <h4 class="mb-4">⋅˚₊‧ ୨ on this page ୧ ‧₊˚ ⋅</h4>
+    <aside class="w-64 ml-10 toc-container">
+      <h2 class="!text-sm font-bold mt-2 mb-4">⋅˚₊‧ ୨ on this page ୧ ‧₊˚ ⋅</h2>
       {{ $toc }}
-    </div>
+    </aside>
     {{ end }}
   </div>
 {{ end }}
