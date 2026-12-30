@@ -6,24 +6,30 @@
 
   {{ $p := .Params }}
   <div class="grid lg:grid-cols-3 gap-2">
-    <div class="not-prose flex cursor-default flex-col space-y-4 rounded-lg border border-white p-4 transition-all duration-150">
-      <img src="/likes.png" alt="likes" class="w-[98px] h-[54px]">
+    <div class="not-prose flex cursor-default flex-col gap-4 space-y-4 rounded-lg border border-white p-4 transition-all duration-150">
+      <h3 class="heading-image">
+        <img src="/likes.png" alt="likes" class="w-[98px] h-[54px]">
+      </h3>
       <ul>
         {{ range $p.likes }}
           <li>{{ . | markdownify }}</li>
         {{ end }}
       </ul>
     </div>
-    <div class="not-prose flex cursor-default flex-col space-y-4 rounded-lg border border-white p-4 transition-all duration-150">
-      <img src="/dislikes.png" alt="dislikes" class="w-[98px] h-[54px]">
+    <div class="not-prose flex cursor-default flex-col gap-4 space-y-4 rounded-lg border border-white p-4 transition-all duration-150">
+      <h3 class="heading-image">
+        <img src="/dislikes.png" alt="dislikes" class="w-[98px] h-[54px]">
+      </h3>
       <ul>
         {{ range $p.dislikes }}
           <li>{{ . | markdownify }}</li>
         {{ end }}
       </ul>
     </div>
-    <div class="not-prose flex cursor-default flex-col space-y-4 rounded-lg border border-white p-4 transition-all duration-150">
-      <img src="/hobbies.png" alt="hobbies" class="w-[98px] h-[54px]">
+    <div class="not-prose flex cursor-default flex-col gap-4 space-y-4 rounded-lg border border-white p-4 transition-all duration-150">
+      <h3 class="heading-image">
+        <img src="/hobbies.png" alt="hobbies" class="w-[98px] h-[54px]">
+      </h3>
       <ul>
         {{ range $p.hobbies }}
           <li>{{ . | markdownify }}</li>

@@ -1,7 +1,11 @@
 {{ define "main" }}
-  <h1>⋅˚₊‧ ୨ {{ lower .Title }} ୧ ‧₊˚ ⋅</h1>
-  {{ .Content }}
-  {{ range .Pages }}
-    <h2><a href="{{ .RelPermalink }}">{{ lower .LinkTitle }}</a></h2>
-  {{ end }}
+  <h2>⋅˚₊‧ ୨ {{ lower .Title }} ୧ ‧₊˚ ⋅</h2>
+    {{ .Content }}
+  <nav>
+    <ul class="">
+      {{ range .Pages }}
+        <li class="!pl-0 py-2 my-2 text-lg font-bold"><a href="{{ .RelPermalink }}" class="!no-underline">{{ lower .LinkTitle }}</a></li>
+      {{ end }}
+    </ul>
+  </nav>
 {{ end }}

@@ -12,7 +12,7 @@
   
   {{- with index site.Menus $menuID }}
     <nav>
-      <ul class="flex list-none m-0 p-0 gap-4">
+      <ul class="flex gap-4">
         {{- partial "inline/menu/walk.html" (dict "page" $page "menuEntries" .) }}
       </ul>
     </nav>
